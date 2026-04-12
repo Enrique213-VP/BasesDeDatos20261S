@@ -1,6 +1,6 @@
 /* ═══════ CONFIGURATION ═══════ */
 const ATTENDANCE_CONFIG = {
-    validCodes: ['SQL', 'BD'],
+    validCodes: ['MER', 'BD'],
     excelUrl: 'https://docs.google.com/spreadsheets/d/1MfT1iGoemO7f23oMoXzvLR3vUUGnpfieovnaqRxavx0/edit?usp=sharing'
 };
 
